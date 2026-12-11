@@ -1,0 +1,82 @@
+{
+  "gerado_em": "2026-12-11T19:27:59-03:00",
+  "relatorios": [
+    {
+      "tipo": "comercial",
+      "data": "2026-12-11",
+      "titulo": "Comercial — plano para 14/12",
+      "conteudo": "### Resumo\n**Hoje (11/12): 0 fechamentos** (meta 3). **Mês: 23 de 69 (33%)**, faltam 46 em 14 dias úteis → **precisamos de 4 por dia** a partir de segunda.\nO ZapSign tem **23 assinados no mês, mas só 14 lançados em Fechamento com vendedor: 9 contratos sem lançamento**. O ranking abaixo está incompleto, então lance esses 9 antes de cobrar alguém. Há **100 assinaturas pendentes** no ZapSign.\n\n### Quem está fraco\n**Comercial 02 (vermelho):** 0 no mês, **9 dias sem fechar**, 0 nos últimos 5. Primeiro confira se algum dos 9 não lançados é dele. Se não for: ouça 2 atendimentos dele hoje e veja onde a conversa morre. Depois troque texto por ligação nos leads dele e faça role-play da objeção \"vou pensar\".\n**Comercial 01 (vermelho):** 4 no mês, **44% do ritmo**, 2 nos últimos 5, 2 dias sem fechar. Ele fecha, mas pouco: revise o script, que pode estar falando de honorários cedo demais. Ponha ele para cobrar as assinaturas pendentes da carteira dele logo cedo.\n**Dra. Anielle (amarelo):** 8 no mês, **89% do ritmo**, 4 nos últimos 5, 2 ontem. Está perto: passe para ela os leads mais quentes da manhã e peça que feche no mesmo atendimento.\nNinguém está verde hoje. Destaque a Dra. Anielle na reunião como referência de ritmo.\n\n### Plano para amanhã (segunda, 14/12)\n- **8h45** Reunião de 15 min: números (23/69, 4 por dia) e meta de cada um.\n- **9h00–9h45** Lançar os 9 contratos assinados sem vendedor em Fechamento.\n- **9h00–10h00** Cobrança das pendentes no ZapSign (100), dividida entre os três.\n- **10h00–12h00** Bloco de ligações, com leads quentes primeiro.\n- **13h00** Checkpoint: quem já fechou? Se o Comercial 02 estiver zerado, ouvir uma ligação dele.\n- **14h00–16h30** 2º bloco de ligações e retorno das assinaturas cobradas.\n- **17h00** Checkpoint final: conferir o lançamento de tudo que foi assinado no dia.\n\n**Meta de amanhã:** Comercial 02: 2 · Comercial 01: 2 · Dra. Anielle: 2 → **6 no total** (o mínimo necessário da equipe é 4).",
+      "dados": {
+        "hoje": "2026-12-11",
+        "amanha": "2026-12-14",
+        "diasUteisMes": 23,
+        "diasUteisPassados": 9,
+        "diasUteisRestantes": 14,
+        "equipe": {
+          "hoje": 0,
+          "metaDia": 3,
+          "mes": 23,
+          "metaMes": 69,
+          "falta": 46,
+          "porDiaNecessario": 4,
+          "percentual": 33,
+          "semVendedor": 0,
+          "lancadosMes": 14,
+          "lancadosHoje": 0
+        },
+        "zapsign": {
+          "pendentes": 100,
+          "assinadosHoje": 0,
+          "assinadosMes": 23
+        },
+        "vendedores": [
+          {
+            "id": "1063a7f6-020d-4316-814d-0f4929ab59df",
+            "nome": "Comercial 02",
+            "hoje": 0,
+            "ontem": 0,
+            "ultimos5": 0,
+            "mes": 0,
+            "meta": 23,
+            "falta": 23,
+            "porDia": 2,
+            "ritmo": 0,
+            "diasSemFechar": 9,
+            "desistencias": 0,
+            "situacao": "vermelho"
+          },
+          {
+            "id": "493f62a5-85d2-427a-9093-8c277dc24756",
+            "nome": "Comercial 01",
+            "hoje": 0,
+            "ontem": 0,
+            "ultimos5": 2,
+            "mes": 4,
+            "meta": 23,
+            "falta": 19,
+            "porDia": 2,
+            "ritmo": 44,
+            "diasSemFechar": 2,
+            "desistencias": 0,
+            "situacao": "vermelho"
+          },
+          {
+            "id": "6ca96d4f-b71c-4caf-aff8-ab8e5037b95f",
+            "nome": "Dra. Anielle",
+            "hoje": 0,
+            "ontem": 2,
+            "ultimos5": 4,
+            "mes": 8,
+            "meta": 23,
+            "falta": 15,
+            "porDia": 2,
+            "ritmo": 89,
+            "diasSemFechar": 1,
+            "desistencias": 0,
+            "situacao": "amarelo"
+          }
+        ]
+      }
+    }
+  ]
+}
