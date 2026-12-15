@@ -1,0 +1,82 @@
+{
+  "gerado_em": "2026-12-15T19:27:53-03:00",
+  "relatorios": [
+    {
+      "tipo": "comercial",
+      "data": "2026-12-15",
+      "titulo": "Comercial — plano para 16/12",
+      "conteudo": "### Resumo\n**Hoje:** 1 fechamento (meta do dia: 3). **Mês:** 38 de 69 (**55% da meta**), faltam 31 em 12 dias úteis → **3 por dia** até o fim do mês.\n**Atenção:** o ZapSign tem 38 assinados no mês, mas só 23 foram lançados em Fechamento com vendedor — **15 contratos sem lançamento**, então o ranking abaixo está incompleto. Lance tudo antes de cobrar resultado de alguém.\n\n### Quem está fraco\n**Comercial 02 (vermelho):** 0 fechamentos no mês, **11 dias sem fechar**, ritmo 0%, 0 nos últimos 5 dias. Primeiro confira se algum dos 15 não lançados é dele. Dicas: ouvir 2 atendimentos dele amanhã de manhã e corrigir na hora; repassar a ele 3–5 leads quentes para destravar o primeiro fechamento.\n**Dra. Anielle (amarelo):** 10 no mês, ritmo 91%, 4 nos últimos 5 dias, não fechou hoje. Dicas: trocar follow-up por texto por ligação nos leads parados; role-play da objeção mais comum (preço/\"vou pensar\").\n**Comercial 01 (amarelo, mas em alta):** 10 no mês, ritmo 91%, **7 nos últimos 5 dias** e fechou hoje e ontem — melhor sequência da equipe. Dica: revisar se o script não fala de honorários cedo demais, para converter os que ainda escapam.\nNinguém está verde ainda; o Comercial 01 é quem está mais perto.\n\n### Plano para amanhã (16/12)\n**8h45** — Reunião de 15 min: números do mês, meta de cada um, lançar os 15 contratos pendentes com vendedor.\n**9h00–9h45** — Cobrança das **78 assinaturas pendentes no ZapSign** (dividir a lista entre os três, ligar, não só mandar mensagem).\n**9h45–11h45** — Bloco de ligação 1 (leads quentes primeiro; líder ouve atendimentos do Comercial 02).\n**13h00** — Checkpoint: quantos fecharam, quem está zerado recebe leads.\n**14h00–16h30** — Bloco de ligação 2 + role-play rápido com Dra. Anielle.\n**17h00** — Checkpoint final: conferir assinaturas do dia e lançamentos no sistema.\n**Meta de amanhã:** Comercial 01 = 2 · Dra. Anielle = 2 · Comercial 02 = 2 → **6 no total** (o mínimo necessário da equipe é 3 por dia; 6 recupera o atraso).",
+      "dados": {
+        "hoje": "2026-12-15",
+        "amanha": "2026-12-16",
+        "diasUteisMes": 23,
+        "diasUteisPassados": 11,
+        "diasUteisRestantes": 12,
+        "equipe": {
+          "hoje": 1,
+          "metaDia": 3,
+          "mes": 38,
+          "metaMes": 69,
+          "falta": 31,
+          "porDiaNecessario": 3,
+          "percentual": 55,
+          "semVendedor": 0,
+          "lancadosMes": 23,
+          "lancadosHoje": 1
+        },
+        "zapsign": {
+          "pendentes": 78,
+          "assinadosHoje": 0,
+          "assinadosMes": 38
+        },
+        "vendedores": [
+          {
+            "id": "1063a7f6-020d-4316-814d-0f4929ab59df",
+            "nome": "Comercial 02",
+            "hoje": 0,
+            "ontem": 0,
+            "ultimos5": 0,
+            "mes": 0,
+            "meta": 23,
+            "falta": 23,
+            "porDia": 2,
+            "ritmo": 0,
+            "diasSemFechar": 11,
+            "desistencias": 0,
+            "situacao": "vermelho"
+          },
+          {
+            "id": "493f62a5-85d2-427a-9093-8c277dc24756",
+            "nome": "Comercial 01",
+            "hoje": 1,
+            "ontem": 1,
+            "ultimos5": 7,
+            "mes": 10,
+            "meta": 23,
+            "falta": 13,
+            "porDia": 2,
+            "ritmo": 91,
+            "diasSemFechar": 0,
+            "desistencias": 0,
+            "situacao": "amarelo"
+          },
+          {
+            "id": "6ca96d4f-b71c-4caf-aff8-ab8e5037b95f",
+            "nome": "Dra. Anielle",
+            "hoje": 0,
+            "ontem": 1,
+            "ultimos5": 4,
+            "mes": 10,
+            "meta": 23,
+            "falta": 13,
+            "porDia": 2,
+            "ritmo": 91,
+            "diasSemFechar": 1,
+            "desistencias": 0,
+            "situacao": "amarelo"
+          }
+        ]
+      }
+    }
+  ]
+}
