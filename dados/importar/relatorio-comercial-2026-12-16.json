@@ -1,0 +1,82 @@
+{
+  "gerado_em": "2026-12-16T19:27:47-03:00",
+  "relatorios": [
+    {
+      "tipo": "comercial",
+      "data": "2026-12-16",
+      "titulo": "Comercial — plano para 17/12",
+      "conteudo": "### Resumo\n**Hoje (16/12): 0 fechamentos** (meta 3/dia). **Mês: 39 de 69 (57%)** — faltam **30 em 11 dias úteis = 3 por dia** até o fim do mês.\n**Atenção:** o ZapSign tem 39 assinados no mês, mas só 23 foram lançados em Fechamento com vendedor — **16 contratos sem vendedor lançado**. O ranking abaixo está incompleto; lance esses 16 antes de cobrar alguém. Há ainda **79 assinaturas pendentes** no ZapSign.\n\n### Quem está fraco\n**Comercial 02 (vermelho):** 0 no mês, 12 dias sem fechar, 0% do ritmo, 0 nos últimos 5 dias. Primeiro confira se algum dos 16 não lançados é dele(a).\n- Ouvir 2–3 atendimentos dele(a) hoje e corrigir na hora; revisar se o script fala de honorários cedo demais.\n- Repassar a ele(a) os leads quentes das pendências do ZapSign e trocar texto por ligação na cobrança.\n**Comercial 01 (amarelo):** 10 no mês, 83% do ritmo, 6 nos últimos 5 dias, 1 dia sem fechar. Está reagindo.\n- Atacar a fila de pendentes do ZapSign primeiro (fechamento mais rápido).\n- Meta clara de 2 assinaturas até 13h para não esfriar a sequência.\n**Dra. Anielle (amarelo):** 10 no mês, 83% do ritmo, 4 nos últimos 5 dias, 2 dias sem fechar.\n- Role-play de 10 min da principal objeção (ex.: \"vou pensar\"/\"já tenho advogado\") na reunião.\n- Bloco de ligações de retorno para quem pediu tempo, em vez de mensagem de texto.\nNinguém está verde hoje — o ritmo de 01 e Anielle é o mais próximo; vale reconhecer o volume dos dois.\n\n### Plano para amanhã (17/12)\n- **8h45** — reunião de 15 min: números, 16 não lançados, metas do dia, role-play.\n- **9h00–9h30** — lançar os 16 contratos com vendedor e dividir as 79 pendências do ZapSign.\n- **9h30–11h30** — bloco de ligação: cobrança de assinaturas pendentes (ligação, não texto).\n- **11h30–12h30** — novos leads / retornos.\n- **13h00** — checkpoint: quantos assinaram? Quem está zerado recebe apoio.\n- **14h00–16h30** — bloco de ligação: leads quentes e propostas enviadas.\n- **17h00** — checkpoint final: placar, quem fecha até 18h, lançar tudo no sistema.\n**Metas de amanhã:** Comercial 02 = 3 · Comercial 01 = 2 · Dra. Anielle = 2 → **7 no total** (a equipe precisa de no mínimo 3/dia para bater os 69).",
+      "dados": {
+        "hoje": "2026-12-16",
+        "amanha": "2026-12-17",
+        "diasUteisMes": 23,
+        "diasUteisPassados": 12,
+        "diasUteisRestantes": 11,
+        "equipe": {
+          "hoje": 0,
+          "metaDia": 3,
+          "mes": 39,
+          "metaMes": 69,
+          "falta": 30,
+          "porDiaNecessario": 3,
+          "percentual": 57,
+          "semVendedor": 0,
+          "lancadosMes": 23,
+          "lancadosHoje": 0
+        },
+        "zapsign": {
+          "pendentes": 79,
+          "assinadosHoje": 0,
+          "assinadosMes": 39
+        },
+        "vendedores": [
+          {
+            "id": "1063a7f6-020d-4316-814d-0f4929ab59df",
+            "nome": "Comercial 02",
+            "hoje": 0,
+            "ontem": 0,
+            "ultimos5": 0,
+            "mes": 0,
+            "meta": 23,
+            "falta": 23,
+            "porDia": 3,
+            "ritmo": 0,
+            "diasSemFechar": 12,
+            "desistencias": 0,
+            "situacao": "vermelho"
+          },
+          {
+            "id": "493f62a5-85d2-427a-9093-8c277dc24756",
+            "nome": "Comercial 01",
+            "hoje": 0,
+            "ontem": 1,
+            "ultimos5": 6,
+            "mes": 10,
+            "meta": 23,
+            "falta": 13,
+            "porDia": 2,
+            "ritmo": 83,
+            "diasSemFechar": 1,
+            "desistencias": 0,
+            "situacao": "amarelo"
+          },
+          {
+            "id": "6ca96d4f-b71c-4caf-aff8-ab8e5037b95f",
+            "nome": "Dra. Anielle",
+            "hoje": 0,
+            "ontem": 0,
+            "ultimos5": 4,
+            "mes": 10,
+            "meta": 23,
+            "falta": 13,
+            "porDia": 2,
+            "ritmo": 83,
+            "diasSemFechar": 2,
+            "desistencias": 0,
+            "situacao": "amarelo"
+          }
+        ]
+      }
+    }
+  ]
+}
