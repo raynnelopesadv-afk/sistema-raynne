@@ -5,21 +5,21 @@
   "diasUteisPassados": 16,
   "diasUteisRestantes": 7,
   "equipe": {
-    "hoje": 0,
+    "hoje": 3,
     "metaDia": 3,
-    "mes": 56,
+    "mes": 59,
     "metaMes": 69,
-    "falta": 13,
+    "falta": 10,
     "porDiaNecessario": 2,
-    "percentual": 81,
+    "percentual": 86,
     "semVendedor": 0,
     "lancadosMes": 25,
     "lancadosHoje": 0
   },
   "zapsign": {
-    "pendentes": 59,
-    "assinadosHoje": 0,
-    "assinadosMes": 56
+    "pendentes": 57,
+    "assinadosHoje": 3,
+    "assinadosMes": 59
   },
   "vendedores": [
     {
