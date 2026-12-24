@@ -1,25 +1,25 @@
 {
-  "hoje": "2026-12-22",
-  "amanha": "2026-12-23",
+  "hoje": "2026-12-23",
+  "amanha": "2026-12-24",
   "diasUteisMes": 23,
-  "diasUteisPassados": 16,
-  "diasUteisRestantes": 7,
+  "diasUteisPassados": 17,
+  "diasUteisRestantes": 6,
   "equipe": {
-    "hoje": 3,
+    "hoje": 1,
     "metaDia": 3,
-    "mes": 59,
+    "mes": 61,
     "metaMes": 69,
-    "falta": 10,
+    "falta": 8,
     "porDiaNecessario": 2,
-    "percentual": 86,
+    "percentual": 88,
     "semVendedor": 0,
-    "lancadosMes": 25,
-    "lancadosHoje": 0
+    "lancadosMes": 26,
+    "lancadosHoje": 1
   },
   "zapsign": {
-    "pendentes": 57,
-    "assinadosHoje": 3,
-    "assinadosMes": 59
+    "pendentes": 55,
+    "assinadosHoje": 1,
+    "assinadosMes": 61
   },
   "vendedores": [
     {
@@ -33,7 +33,7 @@
       "falta": 23,
       "porDia": 4,
       "ritmo": 0,
-      "diasSemFechar": 16,
+      "diasSemFechar": 17,
       "desistencias": 0,
       "situacao": "vermelho"
     },
@@ -46,9 +46,9 @@
       "mes": 10,
       "meta": 23,
       "falta": 13,
-      "porDia": 2,
-      "ritmo": 63,
-      "diasSemFechar": 5,
+      "porDia": 3,
+      "ritmo": 59,
+      "diasSemFechar": 6,
       "desistencias": 0,
       "situacao": "vermelho"
     },
@@ -62,8 +62,8 @@
       "meta": 23,
       "falta": 12,
       "porDia": 2,
-      "ritmo": 69,
-      "diasSemFechar": 3,
+      "ritmo": 65,
+      "diasSemFechar": 4,
       "desistencias": 0,
       "situacao": "vermelho"
     }
