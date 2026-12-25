@@ -1,11 +1,11 @@
 {
-  "hoje": "2026-12-23",
-  "amanha": "2026-12-24",
+  "hoje": "2026-12-24",
+  "amanha": "2026-12-25",
   "diasUteisMes": 23,
-  "diasUteisPassados": 17,
-  "diasUteisRestantes": 6,
+  "diasUteisPassados": 18,
+  "diasUteisRestantes": 5,
   "equipe": {
-    "hoje": 1,
+    "hoje": 0,
     "metaDia": 3,
     "mes": 61,
     "metaMes": 69,
@@ -14,11 +14,11 @@
     "percentual": 88,
     "semVendedor": 0,
     "lancadosMes": 26,
-    "lancadosHoje": 1
+    "lancadosHoje": 0
   },
   "zapsign": {
     "pendentes": 55,
-    "assinadosHoje": 1,
+    "assinadosHoje": 0,
     "assinadosMes": 61
   },
   "vendedores": [
@@ -31,9 +31,9 @@
       "mes": 0,
       "meta": 23,
       "falta": 23,
-      "porDia": 4,
+      "porDia": 5,
       "ritmo": 0,
-      "diasSemFechar": 17,
+      "diasSemFechar": 18,
       "desistencias": 0,
       "situacao": "vermelho"
     },
@@ -47,8 +47,8 @@
       "meta": 23,
       "falta": 13,
       "porDia": 3,
-      "ritmo": 59,
-      "diasSemFechar": 6,
+      "ritmo": 56,
+      "diasSemFechar": 7,
       "desistencias": 0,
       "situacao": "vermelho"
     },
@@ -57,13 +57,13 @@
       "nome": "Dra. Anielle",
       "hoje": 0,
       "ontem": 0,
-      "ultimos5": 1,
+      "ultimos5": 0,
       "mes": 11,
       "meta": 23,
       "falta": 12,
-      "porDia": 2,
-      "ritmo": 65,
-      "diasSemFechar": 4,
+      "porDia": 3,
+      "ritmo": 61,
+      "diasSemFechar": 5,
       "desistencias": 0,
       "situacao": "vermelho"
     }
