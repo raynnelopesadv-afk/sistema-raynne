@@ -1,0 +1,71 @@
+{
+  "hoje": "2026-12-25",
+  "amanha": "2026-12-28",
+  "diasUteisMes": 23,
+  "diasUteisPassados": 19,
+  "diasUteisRestantes": 4,
+  "equipe": {
+    "hoje": 0,
+    "metaDia": 3,
+    "mes": 62,
+    "metaMes": 69,
+    "falta": 7,
+    "porDiaNecessario": 2,
+    "percentual": 90,
+    "semVendedor": 0,
+    "lancadosMes": 26,
+    "lancadosHoje": 0
+  },
+  "zapsign": {
+    "pendentes": 55,
+    "assinadosHoje": 0,
+    "assinadosMes": 62
+  },
+  "vendedores": [
+    {
+      "id": "1063a7f6-020d-4316-814d-0f4929ab59df",
+      "nome": "Comercial 02",
+      "hoje": 0,
+      "ontem": 0,
+      "ultimos5": 0,
+      "mes": 0,
+      "meta": 23,
+      "falta": 23,
+      "porDia": 6,
+      "ritmo": 0,
+      "diasSemFechar": 19,
+      "desistencias": 0,
+      "situacao": "vermelho"
+    },
+    {
+      "id": "493f62a5-85d2-427a-9093-8c277dc24756",
+      "nome": "Comercial 01",
+      "hoje": 0,
+      "ontem": 0,
+      "ultimos5": 0,
+      "mes": 10,
+      "meta": 23,
+      "falta": 13,
+      "porDia": 4,
+      "ritmo": 53,
+      "diasSemFechar": 8,
+      "desistencias": 0,
+      "situacao": "vermelho"
+    },
+    {
+      "id": "6ca96d4f-b71c-4caf-aff8-ab8e5037b95f",
+      "nome": "Dra. Anielle",
+      "hoje": 0,
+      "ontem": 0,
+      "ultimos5": 0,
+      "mes": 11,
+      "meta": 23,
+      "falta": 12,
+      "porDia": 3,
+      "ritmo": 58,
+      "diasSemFechar": 6,
+      "desistencias": 0,
+      "situacao": "vermelho"
+    }
+  ]
+}
